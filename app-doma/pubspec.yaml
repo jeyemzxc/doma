@@ -1,0 +1,39 @@
+name: Doma
+description: "A camote (sweet potato) classification app using ML."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # ML Model Inference - using flutter_tflite for better Dart 3 compatibility
+  tflite_flutter: ^0.12.1
+  image: ^4.7.2
+  image_picker: ^1.0.7
+  camera: ^0.10.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter 
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/orange_camote.jpg
+    - assets/images/purple_camote.jpg
+    - assets/images/white_camote.jpg  
+    - assets/images/yellow_camote.jpg
+    - assets/models/camote_classifier.tflite
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/app_icon.png
